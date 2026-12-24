@@ -1,4 +1,4 @@
- * {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -10,8 +10,8 @@ html {
 
 body {
     font-family: "Sarabun", "Tahoma", sans-serif;
-    color: #334155;
-    background-color: #ffffff;
+    color: #cbd5e1;
+    background-color: #0b131e;
     line-height: 1.7;
 }
 
@@ -27,10 +27,13 @@ body {
 
 /* Hero Banner */
 .hero {
-    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #1e40af 100%);
-    color: #ffffff;
+    background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.22), transparent 45%),
+                radial-gradient(circle at top left, rgba(16, 185, 129, 0.25), transparent 50%),
+                linear-gradient(135deg, #071d18 0%, #0f172a 55%, #2a0c12 100%);
+    color: #f8fafc;
     text-align: center;
     padding: 56px 20px;
+    border-bottom: 1px solid rgba(251, 191, 36, 0.25);
 }
 
 .badge {
@@ -39,9 +42,11 @@ body {
     justify-content: center;
     width: 48px;
     height: 48px;
-    border-radius: 10px;
-    background-color: rgba(255, 255, 255, 0.95);
-    color: #1e3a8a;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+    border: 1px solid rgba(251, 191, 36, 0.6);
+    box-shadow: 0 0 18px rgba(16, 185, 129, 0.35);
     font-weight: 700;
     font-size: 16px;
     margin-bottom: 16px;
@@ -51,48 +56,55 @@ body {
     font-size: clamp(26px, 4vw, 38px);
     font-weight: 700;
     margin-bottom: 8px;
+    letter-spacing: -0.01em;
 }
 
 .subtitle {
     font-size: 16px;
-    color: #dbeafe;
+    color: #fde68a;
     margin-bottom: 22px;
 }
 
 .btn {
     display: inline-block;
-    padding: 8px 20px;
+    padding: 8px 22px;
     border-radius: 999px;
-    background-color: rgba(255, 255, 255, 0.18);
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    color: #ffffff;
+    background-color: rgba(239, 68, 68, 0.2);
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    color: #fef3c7;
     text-decoration: none;
     font-size: 14px;
-    transition: background-color 0.2s ease;
+    transition: all 0.2s ease;
 }
 
 .btn:hover {
-    background-color: rgba(255, 255, 255, 0.3);
+    background-color: rgba(16, 185, 129, 0.28);
+    border-color: #34d399;
+    color: #ffffff;
+    box-shadow: 0 0 14px rgba(16, 185, 129, 0.3);
 }
 
 /* Sections */
 .section {
     padding: 56px 0;
     text-align: center;
+    background-color: #0b131e;
 }
 
 .section-alt {
-    background-color: #f8fafc;
+    background-color: #111c2b;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.1);
 }
 
 .section h2 {
     font-size: 22px;
-    color: #1e3a8a;
+    color: #34d399;
     margin-bottom: 16px;
 }
 
 .section p {
-    color: #64748b;
+    color: #94a3b8;
     font-size: 15px;
 }
 
@@ -105,33 +117,42 @@ body {
 }
 
 .card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
+    background-color: #132031;
+    border: 1px solid rgba(52, 211, 153, 0.22);
+    border-radius: 14px;
     padding: 28px 22px;
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(251, 191, 36, 0.55);
+    box-shadow: 0 12px 28px rgba(16, 185, 129, 0.12);
 }
 
 .icon {
     font-size: 28px;
     margin-bottom: 12px;
+    color: #fbbf24;
 }
 
 .card h3 {
     font-size: 17px;
-    color: #0284c7;
+    color: #f87171;
     margin-bottom: 8px;
 }
 
 .card p {
     font-size: 14px;
-    color: #64748b;
+    color: #94a3b8;
 }
 
 /* Footer */
 .footer {
-    background-color: #1e3a8a;
-    color: #e2e8f0;
+    background: linear-gradient(180deg, #091512 0%, #060c14 100%);
+    border-top: 1px solid rgba(251, 191, 36, 0.2);
+    color: #cbd5e1;
     text-align: center;
     padding: 28px 20px;
     font-size: 13px;
@@ -139,13 +160,13 @@ body {
 
 .footer-title {
     font-weight: 700;
-    color: #ffffff;
+    color: #fbbf24;
     margin-bottom: 4px;
 }
 
 .copyright {
     margin-top: 10px;
-    color: #93c5fd;
+    color: #6ee7b7;
     font-size: 12px;
 }
 
